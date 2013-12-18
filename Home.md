@@ -1,9 +1,9 @@
-Welcome to the xml wiki!
+Welcome to the HMIS XML wiki!
 
-Sub-workgroups:
+**Sub-workgroups:**
  
-Logical Model
+[Logical Model Workgroup](https://github.com/hmis-interop/xml/wiki/Logical-Model-Workgroup-Wiki)
 
-Use Cases
+[Use Cases](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki)
 
-Other Formats
+[Other Formats](https://github.com/hmis-interop/xml/wiki/Other-Formats-Workgroup-Wiki)
