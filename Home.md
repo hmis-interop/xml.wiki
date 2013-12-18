@@ -1,6 +1,7 @@
 Welcome to the xml wiki!
 
-Sub-workgroups: 
+Sub-workgroups:
+ 
 Logical Model
 
 Use Cases
