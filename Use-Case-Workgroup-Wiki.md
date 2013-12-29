@@ -1,8 +1,5 @@
 # Rationale for Use Cases
 
-***
-
-
 # Use Case Listing
 
 ## Data Warehousing
