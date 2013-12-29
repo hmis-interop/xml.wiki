@@ -11,7 +11,12 @@ A reporting database receives batched data covering a
 * incremental uploads which add to or change what already has been uploaded
 
 ## System Migration
-*Chunking Requirements
+* chunking large files - Sometimes a system export migration data set can be very large, especially if the community had been using a particular system for a long period of time.  If most or all of this collected data is exported in a single file, the resulting single file export could be many gigabytes in size, which could be difficult or slow to process by the receiving system.
+* what are the minimal expectations for a system migration export?
+  * what level of detail should it contain
+    * all transactional history?  or just a condensed version with just the latest values for a client?
+    * log files (access, etc.)?
+  * how far back should the data go?
 
 ## Operational Data Exchange
 
@@ -19,9 +24,9 @@ A reporting database receives batched data covering a
 
 ### record synchronization 
 
-#### mobile devices to server 
-* offline/asynchronous
-* synchronous
+* mobile devices to server 
+  1. offline/asynchronous
+  1. synchronous
 
 ## Report Submission
 
