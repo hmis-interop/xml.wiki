@@ -1,4 +1,4 @@
-Welcome to the HMIS XML wiki!
+Welcome to the HMIS XML wiki!  This is a space where you can jot your ideas down, and we can organize our thoughts together.
 
 **Sub-workgroups:**
 
