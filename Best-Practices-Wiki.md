@@ -6,9 +6,9 @@ Handling large XML
 Operational Use of HMIS XML
 * Use web services with an Application Programming Interface (API) 
   * Two main types of web service
-   * REST
-   * SOAP
- * API is a cookbook for things like "add client record", "get client record"
+    * REST
+    * SOAP
+* An API is a cookbook (not software) for things like "add client record", "get client record"
   * There is no standard HMIS API, though non-standard ones exist
 
  
