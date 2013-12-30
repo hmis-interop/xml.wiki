@@ -3,10 +3,12 @@
 Use cases allow us to explain, in real world terms, how HUD HMIS XML is or could be used.  Use cases involve short vignettes and/or diagrams.  With these free-form descriptions, we can specify concrete requirements for designing the data exchange formats and protocols.
 
 # Use Case Listing
-A compendium of the various use cases for HUD HMIS XML we have identified.  Feel free to add your own new use cases, improve the descriptions, or add diagrams to the use cases.
+A compendium of the identified use cases for HUD HMIS XML.  Feel free to add your own new use cases, improve the descriptions, or add diagrams to the use cases.
 
 ## Data Warehousing
-A reporting database receives batched data covering a 
+A reporting database receives XML data 
+* data could be batched, and cover a period of time, such as a month or year.
+* data could be transactional, and the data warehouse is constantly available to collect messages
 * replace all preexisting data on upload of a new batch
 * incremental uploads which add to or change what already has been uploaded
 
