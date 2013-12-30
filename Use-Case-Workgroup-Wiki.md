@@ -3,17 +3,15 @@ Use cases allow us to explain, in real world terms, how HUD HMIS XML is or could
 
 # Use Case Listing
 A compendium of the identified use cases for HUD HMIS XML.  Feel free to add your own new use cases, improve the descriptions, or add diagrams to the use cases.
-
 ## Data Warehousing
 Possible use case description: A database for generating statewide HMIS reports, which could receive HMIS XML data (among other possible input formats).  The HMIS XML only flows into the warehouse.
-
-Data Warehousing Issues
-### Processing Modes
+### Data Warehousing Issues
+#### Processing Modes
 How often is data uploaded?
 * data could be batched, and cover a period of time, such as a month or year of data at a time
 * data could be transactional, and the data warehouse would  be constantly available to collect messages
 
-### Replace or Modify on Upload
+#### Replace or Modify on Upload
 How is the new data incorporated into the warehouse?
 * replace all preexisting data on upload of a new batch for a given period
 * incremental uploads which add to or change what already has been uploaded.  This requires synchronization and record matching
@@ -21,7 +19,7 @@ How is the new data incorporated into the warehouse?
 ## System Migration
 Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.
 
-System Migration Issues
+### System Migration Issues
 * chunking large files - Sometimes a system export migration data set can be very large, especially if the community had been using a particular system for a long period of time.  If most or all of this collected data is exported in a single file, the resulting single file export could be many gigabytes in size, which could be difficult or slow to process by the receiving system.
   *  could we establish an optional data element which specifies which in a series of a set of chunked filed it is?  That way, the receiving system could know to merge all the records somehow in memory or in a database for parsing.
 * what are the minimal expectations for a system migration export?
@@ -29,22 +27,27 @@ System Migration Issues
     * all transactional history?  or just a condensed version with just the latest values for a client?
     * log files (access logs by users, reports run,etc.)?
   * how far back should the data go?
+  * should chunking be required for large data sets?
 
 ## Operational Data Exchange
-Possible use case description #1: One HMIS provider agency both sends and receives updated real-time client information to the community HMIS.  If a record is added or changed to either system, for that provider, a message is sent to the other system, so they stay synchronized for that subset of all HMIS records.
+Possible use case description #1: Synchronization: One HMIS provider agency both sends and receives updated real-time client information to the community HMIS.  If a record is added or changed to either system, for that provider, a message is sent to the other system, so they stay synchronized for that subset of all HMIS records.
 
-Possible use case description #2: Client referrals from one system (HMIS or otherwise) to another
+Possible use case description #2: Referral: An non-HMIS participating agency sends a client referral to a provider which directly uses the HMIS.  The referral is formatted as HMIS XML, and the receiving HMIS sends a confirmation of acceptance of the referral.  Referral fulfillment tracking communication could subsequently occur.
 
-Operational Data Exchange Issues
-
-### record synchronization 
+### Operational Data Exchange Issues
+#### record synchronization 
 * mobile devices to server 
   1. offline/asynchronous
   1. synchronous
 
 ## Report Submission
-A report for submission (for example, how AHAR XML is used to submit a report to HUD HDX).  As in "this data comprises everything you need for an APR report, and nothing more nor less".
+HUD XML is used to convey only the data needed to generate a report for submission (for example, similar to how AHAR XML is used to submit a report to HUD HDX, except the report cell values are not data elements and must be calculated instead).  As in: "this data comprises everything you need to generate an APR report, and nothing more nor less".
 
-Possible use case description:
+Possible use case description: An HMIS participating agency has an agreement with the HMIS lead agency to send client level information, so the lead agency can generate their CoC APR report.  The HMIS participating agency will submit HMIS XML to the lead agency on a quarterly basis.  The XML will contain only the data elements associated with the report, and only final, pertinent data; no historical transactions which are superseded by other data.  The lead agency imports this XML into their HMIS database, and runs the CoC-wide APR report.
+### Report Submission Issues
 
-Report Submission Issues
+
+
+
+
+
