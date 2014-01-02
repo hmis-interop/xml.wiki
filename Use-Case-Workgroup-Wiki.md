@@ -4,7 +4,7 @@ Use cases allow us to explain, in real world terms, how HUD HMIS XML is or could
 # Use Case Listing
 A compendium of the identified use cases for HUD HMIS XML.  Feel free to add your own new use cases, improve the descriptions, or add diagrams to the use cases.
 ## Data Warehousing
-Possible use case description: A database for generating statewide HMIS reports, which could receive HMIS XML data (among other possible input formats).  The HMIS XML only flows into the warehouse.
+Possible use case description: A certain state agency has a database for generating statewide HMIS reports.  They don't have a statewide HMIS, so they need to get HMIS data from the regional CoCs.  To accomplish this, the data warehouse needs to receive HMIS XML data (among other possible input formats) from the regional CoC.  The HMIS XML only flows into the warehouse, and receipt confirmations to the regional CoCs are all that flows back from the State data warehouse.
 ### Data Warehousing Issues
 #### Processing Modes
 How often is data uploaded?
