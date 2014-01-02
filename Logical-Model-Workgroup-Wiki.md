@@ -1,4 +1,5 @@
 # Rationale for Logical Model
+A logical model is useful for defining the relationships between things (objects/actors/entities) in your data model.  Usually a conceptual model is first defined before a logical model, and some of this has been done by means of the "HMIS Glossary of Terms" based on the various iterations of the federal HMIS Data Standard.
 
 # Changes Needed to Logical Model
 
