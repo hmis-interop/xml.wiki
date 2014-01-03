@@ -1,5 +1,5 @@
 # Rationale for Use Cases
-Use cases allow us to explain, in real world terms, how HUD HMIS XML is or could be used.  Use cases involve short vignettes and/or diagrams.  With these free-form descriptions, we can specify concrete requirements for designing the data exchange formats and protocols.
+Use cases allow us to explain, in real world terms, how HUD HMIS XML is, or could be, used.  Use cases involve short vignettes and/or diagrams.  With these free-form descriptions, we can specify concrete requirements for designing the data exchange formats and protocols.
 
 # Use Case Listing
 A compendium of the identified use cases for HUD HMIS XML.  Feel free to add your own new use cases, improve the descriptions, or add diagrams to the use cases.
@@ -10,7 +10,7 @@ A compendium of the identified use cases for HUD HMIS XML.  Feel free to add you
 * [Report Submission](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#report-submission)
 
 ## Data Warehousing
-Possible use case description: A certain state agency has a database for generating statewide HMIS reports.  They don't have a statewide HMIS, so they need to get HMIS data from the regional CoCs.  To accomplish this, the data warehouse needs to receive HMIS XML data (among other possible input formats) from the regional CoC.  The HMIS XML only flows into the warehouse, and receipt confirmations to the regional CoCs are all that flows back from the State data warehouse.
+Possible use case description: A certain state agency has a database for generating statewide HMIS reports.  They don't have a statewide HMIS, so they need to get HMIS data from the regional CoCs.  To accomplish this, the data warehouse needs to receive HMIS XML data (among other possible input formats) from the regional CoCs.  The HMIS XML only flows into the warehouse, and receipt confirmations to the regional CoCs are all that flows back from the statewide data warehouse.
 ### Data Warehousing Issues
 #### Processing Modes
 How often is data uploaded?
@@ -22,6 +22,8 @@ How is the new data incorporated into the warehouse?
 * replace all preexisting data on upload of a new batch for a given period
 * incremental uploads which add to or change what already has been uploaded.  This requires synchronization and record matching
 
+#### Obfuscation, since the data is being aggregated only for reporting purposes
+* Should only hashed identifiers be used?  The current XML format supports this, but a data warehousing usage specification could make this a more clear and standardized practice.
 ## System Migration
 Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.
 
