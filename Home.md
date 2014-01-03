@@ -16,7 +16,7 @@ Welcome to the HMIS XML Wiki.  This is a space where you can jot your ideas down
 **Technical Sections**
 * Chunking
 * Bulk transfer communication protocols
-* APIs
+* Transactional APIs
 
 **[[Best Practices|Best-Practices-Wiki]]**
 Best practices compendium for handling XML.  Feel free to add your best practices here, or expound upon existing ones.
