@@ -9,7 +9,7 @@
     * [REST](http://en.wikipedia.org/wiki/Representational_state_transfer)
     * [SOAP](http://en.wikipedia.org/wiki/SOAP)
   * An API is a cookbook (not software) for things like "add client record", "get client record"
-    * There is no standard HMIS API, though non-standard ones exist
+    * There is no standard HMIS API, though non-standard ones are in use between systems.  An unofficial provider/vendor neutral email listserv and forum for this topic is [here](https://groups.google.com/forum/#!forum/hmis-api).  
 
  
  
