@@ -1,1 +1,1 @@
-informal vendor neutral HMIS API forum [[here|https://groups.google.com/forum/#!forum/hmis-api]] 
+informal software provider/vendor neutral HMIS API forum [[here|https://groups.google.com/forum/#!forum/hmis-api]] 
