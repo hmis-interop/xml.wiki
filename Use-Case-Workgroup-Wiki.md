@@ -14,7 +14,7 @@ Possible use case description: A certain state agency has a database for generat
 ### Data Warehousing Issues
 #### Processing Modes
 How often is data uploaded?
-* data could be batched, and cover a period of time, such as a month or year of data at a time
+* data could be batched, and cover a period of time, such as a month or year of data at a time.  Since the batches could be large, chunking of large XML could be employed.
 * data could be transactional, and the data warehouse would  be constantly available to collect messages
 
 #### Replace or Modify on Upload
@@ -23,7 +23,8 @@ How is the new data incorporated into the warehouse?
 * incremental uploads which add to or change what already has been uploaded.  This requires synchronization and record matching
 
 #### Obfuscation, since the data is being aggregated only for reporting purposes
-* Should only hashed identifiers be used?  The current XML format supports this, but a data warehousing usage specification could make this a more clear and standardized practice.
+* Should only hashed (one-way encryption) personal identifiers be used for warehousing?  The current XML format supports this, but a data warehousing usage specification could make this a more clear and standardized practice.
+
 ## System Migration
 Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.
 
