@@ -14,7 +14,7 @@ Possible use case description: A certain state agency has a database for generat
 ### Data Warehousing Issues
 #### Processing Modes
 How often is data uploaded?
-* data could be batched, and cover a period of time, such as a month or year of data at a time.  Since the batches could be large, chunking of large XML could be employed.
+* data could be batched, and cover a period of time, such as a month or year of data at a time.  Since the batches could be large, [[chunking of large XML|Chunking-Large-Files]] could be employed.
 * data could be transactional, and the data warehouse would  be constantly available to collect messages
 
 #### Replace or Modify on Upload
@@ -26,7 +26,7 @@ How is the new data incorporated into the warehouse?
 * Should only hashed (one-way encryption) personal identifiers be used for warehousing?  The current XML format supports this, but a data warehousing usage specification could make this a more clear and standardized practice.
 
 #### Receipt Confirmation
-* Should there be a simple protocol for web uploads, so the receiving system can confirm to the sending system that the data has been successfully received and validated?  This could involve using a very simple set of existing [HTTP return codes|http://en.wikipedia.org/wiki/List_of_HTTP_status_codes] and validation messages.
+* Should there be a simple protocol for web uploads, so the receiving system can confirm to the sending system that the data has been successfully received and validated?  This could involve using a very simple set of existing [[HTTP return codes|http://en.wikipedia.org/wiki/List_of_HTTP_status_codes]] and validation messages.
   * 202 = accepted/success with message "valid XML"
   * 500 = receiving server (data warehouse) had any type error.  Specific error stated in message
   * 422 = unprocessable: XML received successfully, but there was a validation error, specific validation error message accompanies it
