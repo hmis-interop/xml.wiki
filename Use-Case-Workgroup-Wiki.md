@@ -22,8 +22,15 @@ How is the new data incorporated into the warehouse?
 * replace all preexisting data on upload of a new batch for a given period
 * incremental uploads which add to or change what already has been uploaded.  This requires synchronization and record matching
 
-#### Obfuscation, since the data is being aggregated only for reporting purposes
+#### Obfuscation of Client Identifiers, since the data is being aggregated only for reporting purposes
 * Should only hashed (one-way encryption) personal identifiers be used for warehousing?  The current XML format supports this, but a data warehousing usage specification could make this a more clear and standardized practice.
+
+#### Receipt Confirmation
+* Should there be a simple protocol for web uploads, so the receiving system can confirm to the sending system that the data has been successfully received and validated?  This could involve using a very simple set of existing [HTTP return codes|http://en.wikipedia.org/wiki/List_of_HTTP_status_codes] and validation messages.
+  * 202 = accepted/success with message "valid XML"
+  * 500 = receiving server (data warehouse) had any type error.  Specific error stated in message
+  * 422 = unprocessable: XML received successfully, but there was a validation error, specific validation error message accompanies it
+  * 400 = sending client used bad syntax or tried to do something not allowed
 
 ## System Migration
 Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.
