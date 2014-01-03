@@ -1,0 +1,1 @@
+informal vendor neutral HMIS API forum [[here|https://groups.google.com/forum/#!forum/hmis-api]] 
