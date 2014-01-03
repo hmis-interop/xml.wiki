@@ -33,10 +33,10 @@ How is the new data incorporated into the warehouse?
   * 400 = sending client used bad syntax or tried to do something not allowed
 
 ## System Migration
-Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.
+Possible use case description: A customer needs to change HMIS systems.  All possible data from the legacy system needs to be imported into the new system.  The legacy system will generate HUD XML of as much data that can be mapped to HMIS XML as possible.  The importing system will parse the generated 
 
 ### System Migration Issues
-* chunking large files - Sometimes a system export migration data set can be very large, especially if the community had been using a particular system for a long period of time.  If most or all of this collected data is exported in a single file, the resulting single file export could be many gigabytes in size, which could be difficult or slow to process by the receiving system.
+* chunking large files - Sometimes a system export migration data set can be very large, especially if the community had been using a particular system for a long period of time.  If most or all of this collected data is exported in a single file, the resulting single file export could be many gigabytes in size, which could be difficult or slow to process by the receiving system.  More on this [[here|Chunking-Large-Files]]
   *  could we establish an optional data element which specifies which in a series of a set of chunked filed it is?  That way, the receiving system could know to merge all the records somehow in memory or in a database for parsing.
 * what are the minimal expectations for a system migration export?
   * what level of detail should it contain?  Enrollments, demographics, service events, releases of information… ?
