@@ -14,9 +14,9 @@ Welcome to the HMIS XML Wiki.  This is a space where you can jot your ideas down
 **[[Issue Tracker|https://github.com/hmis-interop/xml/issues]]** Read the open and closed issues, discussion, and their resolution here.  Get an account, be accepted as a project comitter, and log new issues.
 
 **Technical Sections**
-* Chunking
-* Bulk transfer communication protocols
-* Transactional APIs
+* [[Chunking Large Files|Chunking-Large-Files]]
+* [[Bulk Transfer Communication Protocols|Bulk-Transfer-Communication-Protocols]]
+* [[Transactional APIs|Transactional APIs]]
 
 **[[Best Practices|Best-Practices-Wiki]]**
 Best practices compendium for handling XML.  Feel free to add your best practices here, or expound upon existing ones.
