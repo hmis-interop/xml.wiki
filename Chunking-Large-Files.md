@@ -1,4 +1,4 @@
-# Reasons for Using
+# Reasons for Chunking Large Files
 * A single exported file may be difficult to send or process by the receiving system.  To resolve this problem, the large file may be split into many exports.
 
 # Problems Chunking Must Overcome
