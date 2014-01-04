@@ -18,7 +18,12 @@ How often is data uploaded?
 * data could be transactional, and the data warehouse would  be constantly available to collect messages
 
 #### Complete Records
-* Will there need to be any definition of or will it be allowed to upload any updates, no matter how small?  That is, is there any need to define what is an atomic transaction for the purpose of data warehousing?  For synchronization purposes, there is utility in allowing simply a single date of birth to be changed, or even to revise the collection date of a date of birth.  
+* Should there be definition as to whether it will be allowed to upload any size update, no matter how small?  That is, is there any need to define what is an atomic transaction for the purpose of data warehousing?  For synchronization purposes, there is utility in allowing simply a single date of birth to be changed, or even to revise the collection date of a date of birth. But for that, the ID of the wrapping element (Person) would also need to be sent to identify which person is being changed, so it is not valid to simply send the date of birth. But another example brought up in [[issue 18|https://github.com/hmis-interop/xml/issues/18]] describes how it is valid, yet impractical, to send an enrollment end date without a start date, since there would never be a complete enrollment record without a start date.  So, should complete records be required for data warehousing, and what are the pros and cons of this.
+Pros: 
+* easier to verify that incoming data always represents a complete data set
+Cons: 
+* small changes can't be made to correct errors, makes updates, synchronize, etc.
+* data completeness can be assessed with data quality reports 
 
 #### Synchronization Locking
 * Is there a need to communicate that records are locked from synchronization after a reporting year is closed? 
