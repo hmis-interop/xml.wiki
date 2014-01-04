@@ -17,6 +17,12 @@ How often is data uploaded?
 * data could be batched, and cover a period of time, such as a month or year of data at a time.  Since the batches could be large, [[chunking of large XML|Chunking-Large-Files]] could be employed.
 * data could be transactional, and the data warehouse would  be constantly available to collect messages
 
+#### Complete Records
+* Will there need to be any definition of or will it be allowed to upload any updates, no matter how small?  That is, is there any need to define what is an atomic transaction for the purpose of data warehousing?  For synchronization purposes, there is utility in allowing simply a single date of birth to be changed, or even to revise the collection date of a date of birth.  
+
+#### Synchronization Locking
+* Is there a need to communicate that records are locked from synchronization after a reporting year is closed? 
+
 #### Replace or Modify on Upload
 How is the new data incorporated into the warehouse?
 * replace all preexisting data on upload of a new batch for a given period
