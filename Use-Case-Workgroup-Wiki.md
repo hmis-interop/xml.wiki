@@ -57,7 +57,7 @@ Possible use case description: A customer needs to change HMIS systems.  All pos
     * log files (access logs by users, reports run,etc.)?
   * how far back should the data go?
   * should chunking be required for large data sets?
-  * Complete Records.  Is there any need to define what is an atomic transaction for the purpose of system migration?  For example, issue 18 describes how it is valid, yet impractical, to send an enrollment end date without a start date, since there would never be a complete enrollment record without a start date. So, should complete records be required for system migration?  What are considered complete records sets for each of the element types, such as an enrollment?
+  * Complete Records.  Is there any need to define what is an atomic transaction for the purpose of system migration?  For example, issue 18 describes how it is valid, yet impractical, to send an enrollment end date without a start date, since there would never be a complete enrollment record without a start date. So, should complete records be required for system migration?  What are considered complete records sets for each of the element types, such as an enrollment?  If system migrations involve all transactions, could, say, all recorded end dates be transmitted, or just the final end date that actually happened?  This could affect the cardinality.
 
 ## Operational Data Exchange
 Possible use case description #1: Synchronization: One HMIS provider agency both sends and receives updated real-time client information to the community HMIS.  If a record is added or changed to either system, for that provider, a message is sent to the other system, so they stay synchronized for that subset of all HMIS records.
@@ -75,6 +75,7 @@ HUD XML is used to convey only the data needed to generate a report for submissi
 
 Possible use case description: An HMIS participating agency has an agreement with the HMIS lead agency to send client level information, so the lead agency can generate their CoC APR report.  The HMIS participating agency will submit HMIS XML to the lead agency on a quarterly basis.  The XML will contain only the data elements associated with the report, and only final, pertinent data; no historical transactions which are superseded by other data.  The lead agency imports this XML into their HMIS database, and runs the CoC-wide APR report.
 ### Report Submission Issues
+* Complete Records.  Is there any need to define what is an atomic transaction for the purpose of report submission?  For example, issue 18 describes how it is valid, yet impractical, to send an enrollment end date without a start date, since there would never be a complete enrollment record without a start date. So, should complete records be required for report submission?  What are considered complete records sets for each of the element types, such as an enrollment?
 
 
 
