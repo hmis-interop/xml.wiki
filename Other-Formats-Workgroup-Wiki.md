@@ -4,4 +4,5 @@
 
 # Other Formats
 * [JSON Format](JSON-Format)
+   common questions regarding JSON: extensibility and validation mechanism (anyone feel free to expound upon these)
 * CSV (see existing HUD HMIS recommended technology pages at [http://www.hudhdx.info/VendorResources.aspx](http://www.hudhdx.info/VendorResources.aspx))
