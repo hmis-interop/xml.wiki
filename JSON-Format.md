@@ -3,7 +3,11 @@ JSON (JavaScript Object Notation) is a lightweight data-interchange format. It i
 _References:_
  [JSON.org](http://www.json.org/)
 
-* Message Structure Overview
+## Extensibility and Data Validation
+JSON has been extended by 3rd-party sources. However, it's main purpose is the simple and succinct transport of data. This it accomplishes with two structures which many languages can support natively. 
+There is no support inherent in JSON for data validation. Validation typically occurs at the source and target systems not in the data-interchange format. There are 3rd party libraries implementing validations, however in all cases this results in a heavier JSON message as the validation rules are being packaged along with the data.
+
+## Message Structure Overview
 * Context Definition
 * Example Messages
 * HUD-JSON Data Definitions
