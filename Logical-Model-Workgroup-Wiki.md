@@ -15,5 +15,6 @@ The existing data model (see section below) provided with the HMIS 3.0 Schema do
 -we need to determine if current CSV format fits this model.  If not, we should harmonize them with a revision to this model.
 
 ## Preliminary logic model for March 2010 HMIS Data Standards
+This is an approximation of the logical model assumed by the APR Programming Specifications and the March 2010 HMIS Data Standards.
 ![Preliminary Diagram for HMIS Data Standards]
 (https://www.lucidchart.com/publicSegments/view/52d6b65a-da08-49dc-8bba-532a0a00c655/image.png)
