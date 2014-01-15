@@ -8,6 +8,8 @@ A compendium of the identified use cases for HUD HMIS XML.  Feel free to add you
 * [System Migration](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#system-migration)
 * [Operational Data Exchange](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#operational-data-exchange)
 * [Report Submission](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#report-submission)
+* [VA HMIS Repository](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#va-hmis-repository)
+* [CoC Data Exchange](https://github.com/hmis-interop/xml/wiki/Use-Case-Workgroup-Wiki#coc-data-exchange)
 
 ## Data Warehousing
 Possible use case description: A certain state agency has a database for generating statewide HMIS reports.  They don't have a statewide HMIS, so they need to get HMIS data from the regional CoCs.  To accomplish this, the data warehouse needs to receive HMIS XML data (among other possible input formats) from the regional CoCs.  The HMIS XML only flows into the warehouse, and receipt confirmations to the regional CoCs are all that flows back from the statewide data warehouse.
@@ -90,7 +92,7 @@ Use case description:  VA's Supportive Services for Veteran Families (SSVF) prog
 * All data for the grant year is uploaded each month and replaces previous uploads.
 * This assumes that the export process is able to filter data by date range based on entry / exit dates.  Where an export process is not able to filter in this way, the Repository can accept all program data from the beginning of time.
 
-## CoC Data Exchange (2014 Data Standards)
+## CoC Data Exchange
 Use case description:  Projects operating in more than one CoC have historically been required to participate in each CoC's HMIS implementation.  The requirement was not enforced, however, and given that some grants cover more than 20 CoCs, the time/cost burden made it impractical.  HUD's current intent is to alter the project descriptor data element for the CoC Code to permit the identification of as many CoCs as applicable in order to allow these projects to participate in a single HMIS.  Enrollments (for projects operating in multiple CoCs) will be linked to a particular CoC, enabling the HMIS to filter reports such that only data for the appropriate CoC is included and to export data for other CoCs.
 
 ### CoC Data Exchange Notes
