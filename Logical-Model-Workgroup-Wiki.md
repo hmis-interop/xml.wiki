@@ -5,7 +5,7 @@ A [logical model](http://en.wikipedia.org/wiki/Logical_data_model) is useful for
 The existing data model (see section below) provided with the HMIS 3.0 Schema documentation should be modified to clarify usage and accommodate pending changes to HMIS Data Standard expected in 2014.
 
 #Existing Work
-Logical model for HUD HMIS XML 3.0 (current)
+## Logical model for HUD HMIS XML 3.0 (current)
 ![UML Class Diagram for HUD HMIS XML 3.0](http://xsd.alexandriaconsulting.com/trac/export/1078/tags/HUD_HMIS_XML/HUD_HMIS_XML_3.0-RC5-final/class_diagram.png)
 
 -the source file for this diagram is located [here](https://github.com/hmis-interop/xml/blob/master/doc/HUD_HMIS_UML.zargo) in the repository.  It is written using the open source Argo UML program: [http://argouml.tigris.org](http://argouml.tigris.org)
@@ -13,3 +13,7 @@ Logical model for HUD HMIS XML 3.0 (current)
 -the logical model uses a AIRS XSD 3.1 logical model
 
 -we need to determine if current CSV format fits this model.  If not, we should harmonize them with a revision to this model.
+
+## Preliminary logic model for March 2010 HMIS Data Standards
+![Preliminary Diagram for HMIS Data Standards]
+(https://www.lucidchart.com/publicSegments/view/52d6b65a-da08-49dc-8bba-532a0a00c655/image.png)
