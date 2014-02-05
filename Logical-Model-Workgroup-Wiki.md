@@ -18,3 +18,10 @@ The existing data model (see section below) provided with the HMIS 3.0 Schema do
 This is an approximation of the logical model assumed by the APR Programming Specifications and the March 2010 HMIS Data Standards.
 ![Preliminary Diagram for HMIS Data Standards]
 (https://www.lucidchart.com/publicSegments/view/52d6b65a-da08-49dc-8bba-532a0a00c655/image.png)
+
+## food for thought: Cross government agency interoperability model project (NIEM): 
+
+ * https://www.niem.gov/technical/Pages/niem-uml.aspx
+
+ * Draft logic model by NIEM Human Services Domain 
+![from http://www.acf.hhs.gov/nhsia-definition HHS ACF Interoperability Project](https://github.com/hserv/open-human-services/blob/master/doc/NHSIA_conceptual_data_model.jpeg?raw=true)
