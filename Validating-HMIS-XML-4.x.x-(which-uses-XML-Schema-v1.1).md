@@ -1,6 +1,6 @@
 To validate XML docs against a schema, you don't have to write a validator; they are already written for the programming language you are using.  I use Java, and Java has two main XML Schema 1.1 validation libraries you can use: Xerces and Saxon.
 
-For my specific methodology, this is how I validate XML Schema 1.1: 
+For my specific methodology, this is how I validate XML Schema 1.1 (make sure you use a 1.1 validator, specified with the "-xsd11" switch): 
 
 cd ~/validate11
 java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_4_0_4101_20.xml
@@ -26,4 +26,4 @@ drwxrwxr-x  3 eric eric    4096 Feb 24 17:31 src
 
 
 Further reading on Xerces: https://xerces.apache.org/xerces2-j/faq-xs.html#faq-1
-Here's a link to where you can get the Xerces standalone validator (get the Xerces2 Java zip or tar.gz): http://xerces.apache.org/mirrors.cgi
+Here's a link to where you can get the Xerces standalone validator (get the Xerces2 Java Binary zip or tar.gz): http://xerces.apache.org/mirrors.cgi
