@@ -2,8 +2,8 @@ To validate XML docs against a schema, you don't have to write a validator; they
 
 For my specific methodology, this is how I validate XML Schema 1.1: 
 
-# cd ~/validate11
-# java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_4_0_4101_20.xml
+cd ~/validate11
+java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_4_0_4101_20.xml
 
 And I run this from a directory that has the schema I want to validate with (HMIS XML 4.0.1).  And the contents of the validate11 folder are: 
 
