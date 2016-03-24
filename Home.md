@@ -1,6 +1,8 @@
 #  HMIS XML Wiki  
 Welcome to the HMIS XML Wiki.  This is a space where you can jot your ideas down, and we can organize our thoughts together.
 
+[Validation tips](https://github.com/hmis-interop/xml/wiki/Validating-HMIS-XML-4.x.x-(which-uses-XML-Schema-v1.1))
+
 **Sub-workgroups:**
 
 | [[Logical Model Workgroup|Logical-Model-Workgroup-Wiki]] | [[Use Cases Workgroup|Use-Case-Workgroup-Wiki]] | [[Other Formats Workgroup|Other-Formats-Workgroup-Wiki]] |
