@@ -45,7 +45,7 @@ drwxrwxr-x  3 eric eric    4096 Feb 24 17:31 src
 Then run the validation and send the results to a text file for your analysis:
 
 ```
-java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_6_1_1_4101_20.xml &>> ~/Desktop/validation_result_3-20-2017-2.txt&>> ~/Desktop/validation_result_3-20-2017-2.txt
+java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_6_1_1_4101_20.xml &>> ~/Desktop/validation_result_1-20-2018-1.txt
 ```
 
 Further reading on Xerces: https://xerces.apache.org/xerces2-j/faq-xs.html#faq-1
