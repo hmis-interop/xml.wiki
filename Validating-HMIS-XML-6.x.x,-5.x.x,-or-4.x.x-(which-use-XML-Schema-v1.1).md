@@ -2,12 +2,22 @@ To validate XML docs against a schema, you don't have to write a validator; they
 
 For my specific methodology, this is how I validate XML Schema 1.1 (make sure you use a 1.1 validator, specified with the "-xsd11" switch): 
 
-cd ~/validate11
-java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_4_0_4101_20.xml
+First, pull down the schema off github.
 
-And I run this from a directory that has the schema I want to validate with (HMIS XML 4.0.1).  And the contents of the validate11 folder are: 
+```git clone https://github.com/hmis-interop/xml.git hmis-xml```
 
-eric@eric-X1:~/validate11$ ls -al
+Then switch to the version on the schema you wish to validate against.  We'll validate against v6.1.1 in this examplel
+
+```cd ~/git/hmis-xml
+git checkout v6.1.1```
+
+Then pull down Xerces off the web.  I put the libraries in a "validate11" directory.  Then run it, pointing Xerces at your XML and your schema.
+
+```cd ~/validate11```
+
+And I run this from a directory that has the schema I want to validate with (HMIS XML Schema 6.1.1).  And the contents of the validate11 folder are: 
+
+```eric@eric-lappy:~/validate11$ ls -al
 total 2672
 drwxrwxr-x  5 eric eric    4096 Mar 23 19:28 .
 drwxr-xr-x 42 eric eric    4096 Mar 23 19:30 ..
@@ -23,7 +33,12 @@ drwxrwxr-x  3 eric eric    4096 Feb 24 17:31 src
 -rw-r--r--  1 eric eric 1474793 Nov 26  2010 xercesImpl.jar
 -rw-r--r--  1 eric eric  175697 Nov 26  2010 xercesSamples.jar
 -rw-r--r--  1 eric eric  220536 Nov 26  2010 xml-apis.jar
+```
 
+Then run the validation and send the results to a text file for your analysis:
+
+```java -cp xercesSamples.jar:xml-apis.jar:xercesImpl.jar:org.eclipse.wst.xml.xpath2.processor_1.1.0.jar:cupv10k-runtime.jar jaxp.SourceValidator -f -xsd11 -i /home/eric/HUD_6_1_1_4101_20.xml &>> ~/Desktop/validation_result_3-20-2017-2.txt&>> ~/Desktop/validation_result_3-20-2017-2.txt
+```
 
 Further reading on Xerces: https://xerces.apache.org/xerces2-j/faq-xs.html#faq-1
 Here's a link to where you can get the Xerces standalone validator (get the Xerces2 Java Binary zip or tar.gz): http://xerces.apache.org/mirrors.cgi
