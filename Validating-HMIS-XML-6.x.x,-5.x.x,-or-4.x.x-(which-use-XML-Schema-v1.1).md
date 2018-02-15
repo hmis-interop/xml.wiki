@@ -8,16 +8,18 @@ First, pull down the schema off github.
 git clone https://github.com/hmis-interop/xml.git hmis-xml
 ```
 
-Then switch to the version on the schema you wish to validate against.  We'll validate against v6.1.1 in this examplel
+Then switch to the version on the schema you wish to validate against.  We'll validate against HMIS XSD v6.1.1 in this example.
 
 ```
 cd ~/git/hmis-xml
-git checkout v6.1.1```
+git checkout v6.1.1
+```
 
 Then pull down Xerces off the web.  I put the libraries in a "validate11" directory.  Then run it, pointing Xerces at your XML and your schema.
 
 ```
-cd ~/validate11```
+cd ~/validate11
+```
 
 And I run this from a directory that has the schema I want to validate with (HMIS XML Schema 6.1.1).  And the contents of the validate11 folder are: 
 
